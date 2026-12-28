@@ -1,41 +1,32 @@
-<div align="center">
+# Reyhan
 
-# Halo, gue Reyhann 👋
+**Web Developer** — membangun website dan tools online yang praktis dipakai.
 
-### Manusia biasa yang upload ke GitHub cuma karena lagi ada ide.
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/clazepl)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@clazepl)
-
-</div>
+[Instagram](https://instagram.com/clazepl) · [TikTok](https://www.tiktok.com/@clazepl)
 
 ---
 
-## Tentang gue
+## Tentang
 
-Kenalin, nama gue teks yang di paling atas. Gue suka ngoprek website dan aplikasi, nyobain ide yang tiba-tiba muncul, lalu ngubahnya jadi sesuatu yang beneran bisa dipakai.
+Gue suka ngoprek website dan aplikasi, nyobain ide yang tiba-tiba muncul, lalu ngubahnya jadi sesuatu yang beneran bisa dipakai. Di luar coding, gue hobi dengerin musik dan nyobain band baru.
 
-Di sini isinya bakal campur-campur: eksperimen, proyek iseng, sampai tools yang semoga berguna buat orang lain juga.
+## Proyek
 
-- 🛠️ Lagi bangun **Toolsku**, all-in-one online tools yang fokusnya cepat, praktis, dan privasi.
-- 💡 Suka bikin sesuatu dari ide random.
-- 🎧 Di luar coding, gue hobi dengerin musik dan nyobain band baru.
-- 🌱 Masih terus belajar, jadi jangan heran kalau repo gue isinya eksperimen.
+**[Toolsku](https://toolsku-ochre.vercel.app)** — all-in-one online tools, 276 tools dalam satu tempat. Fokus cepat, praktis, dan privasi: banyak tools diproses langsung di perangkat, tanpa login.
+
+[Repo Toolsku](https://github.com/ReyhanClazee/toolsku)
 
 ## Tech Stack
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,py,php,tailwind,nextjs" alt="JavaScript, HTML, CSS, Python, PHP, Tailwind CSS, dan Next.js" />
-  </a>
-</p>
+JavaScript · HTML · CSS · Python · PHP · Tailwind CSS · Next.js
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ReyhanClazee&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" width="430" alt="Statistik GitHub ReyhanClazee" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ReyhanClazee&theme=tokyonight&hide_border=true" width="430" alt="Streak GitHub ReyhanClazee" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ReyhanClazee&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ReyhanClazee&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=false">
+  <img alt="Statistik GitHub ReyhanClazee" src="https://github-readme-stats.vercel.app/api?username=ReyhanClazee&show_icons=true&hide_border=true&include_all_commits=true&count_private=false" width="430">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ReyhanClazee/ReyhanClazee/output/pacman-contribution-graph-dark.svg">
@@ -45,8 +36,4 @@ Di sini isinya bakal campur-campur: eksperimen, proyek iseng, sampai tools yang 
 
 ---
 
-<div align="center">
-
-**Ada ide? Gas bikin dulu, rapiin belakangan.**
-
-</div>
+Ada ide? Gas bikin dulu, rapiin belakangan.
