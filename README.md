@@ -12,7 +12,7 @@ Gue suka ngoprek website dan aplikasi, nyobain ide yang tiba-tiba muncul, lalu n
 
 ## Proyek
 
-**[Toolsku](https://toolsku-ochre.vercel.app)** — all-in-one online tools, 276 tools dalam satu tempat. Fokus cepat, praktis, dan privasi: banyak tools diproses langsung di perangkat, tanpa login.
+**[Toolsku](https://toolsku-ochre.vercel.app)** — all-in-one online tools, 276 tools dalam satu tempat. Toolsku mementingkan keamanan pengguna saat mengubah dan mengedit file: banyak tools diproses langsung di perangkat tanpa diunggah ke server, sehingga file lo terhindar dari kebocoran data. Cepat, praktis, dan tanpa login.
 
 [Repo Toolsku](https://github.com/ReyhanClazee/toolsku)
 
