@@ -33,9 +33,9 @@ Saya berfokus pada pengembangan produk digital yang praktis dan mudah digunakan,
 ## GitHub Stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ReyhanClazee&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ReyhanClazee&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=false">
-  <img alt="Statistik GitHub ReyhanClazee" src="https://github-readme-stats.vercel.app/api?username=ReyhanClazee&show_icons=true&hide_border=true&include_all_commits=true&count_private=false" width="430">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ReyhanClazee&theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ReyhanClazee&theme=default">
+  <img alt="Statistik GitHub ReyhanClazee" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ReyhanClazee&theme=default">
 </picture>
 
 <picture>
