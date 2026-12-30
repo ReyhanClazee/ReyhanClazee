@@ -8,7 +8,7 @@
 
 ## Tentang
 
-Gue suka mengubah ide jadi produk yang beneran bisa dipakai: mulai dari planning, membangun, menguji, sampai deploy. Fokus gue di tools yang cepat, privasi pengguna, dan pengalaman yang enak dipakai dari HP maupun desktop. Di luar coding, gue hobi dengerin musik dan nyobain band baru.
+Saya berfokus pada pengembangan produk digital yang praktis dan mudah digunakan, mulai dari perencanaan, pembangunan, pengujian, hingga deployment. Minat utama saya adalah tools berbasis web, privasi pengguna, dan pengalaman penggunaan yang baik di perangkat mobile maupun desktop.
 
 ## Proyek Pilihan
 
@@ -19,7 +19,7 @@ Gue suka mengubah ide jadi produk yang beneran bisa dipakai: mulai dari planning
 
 **[Muse Hub](https://github.com/ReyhanClazee/Muse-Hub)** — aplikasi Android berbahasa Indonesia buat mengelola beberapa akun Muse dalam satu tempat, dibangun dengan Tauri, TypeScript, dan Rust.
 
-**[Portofolio](https://portofolio-reyhan.vercel.app)** — portofolio coding gue dengan studi kasus proyek, tech stack, dan sertifikat.
+**[Portofolio](https://portofolio-reyhan.vercel.app)** — portofolio coding dengan studi kasus proyek, tech stack, dan sertifikat.
 [Repo](https://github.com/ReyhanClazee/portofolio-reyhan)
 
 ## Tech Stack
@@ -43,7 +43,3 @@ Gue suka mengubah ide jadi produk yang beneran bisa dipakai: mulai dari planning
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ReyhanClazee/ReyhanClazee/output/pacman-contribution-graph.svg">
   <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/ReyhanClazee/ReyhanClazee/output/pacman-contribution-graph.svg">
 </picture>
-
----
-
-Ada ide? Gas bikin dulu, rapiin belakangan.
