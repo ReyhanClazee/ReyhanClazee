@@ -1,24 +1,34 @@
 # Reyhan
 
-**Web Developer** — membangun website dan tools online yang praktis dipakai.
+**Web Developer** — membangun website, tools online, dan aplikasi yang praktis dipakai.
 
-[Instagram](https://instagram.com/clazepl) · [TikTok](https://www.tiktok.com/@clazepl)
+[Portofolio](https://portofolio-reyhan.vercel.app) · [Instagram](https://instagram.com/clazepl) · [TikTok](https://www.tiktok.com/@clazepl)
 
 ---
 
 ## Tentang
 
-Gue suka ngoprek website dan aplikasi, nyobain ide yang tiba-tiba muncul, lalu ngubahnya jadi sesuatu yang beneran bisa dipakai. Di luar coding, gue hobi dengerin musik dan nyobain band baru.
+Gue suka mengubah ide jadi produk yang beneran bisa dipakai: mulai dari planning, membangun, menguji, sampai deploy. Fokus gue di tools yang cepat, privasi pengguna, dan pengalaman yang enak dipakai dari HP maupun desktop. Di luar coding, gue hobi dengerin musik dan nyobain band baru.
 
-## Proyek
+## Proyek Pilihan
 
-**[Toolsku](https://toolsku-ochre.vercel.app)** — all-in-one online tools, 276 tools dalam satu tempat. Toolsku mementingkan keamanan pengguna saat mengubah dan mengedit file: banyak tools diproses langsung di perangkat tanpa diunggah ke server, sehingga file lo terhindar dari kebocoran data. Cepat, praktis, dan tanpa login.
+**[Toolsku](https://toolsku-ochre.vercel.app)** — all-in-one online tools dengan 276 tools dalam satu tempat. Banyak proses file berjalan langsung di perangkat pengguna tanpa diunggah ke server, jadi lebih aman buat file pribadi. Tanpa wajib login.
+[Repo](https://github.com/ReyhanClazee/toolsku)
 
-[Repo Toolsku](https://github.com/ReyhanClazee/toolsku)
+**[Compressku](https://github.com/ReyhanClazee/compressku)** — CLI Python lokal buat kompres foto, video, dan audio, termasuk target ukuran file dan preset platform. Open source dengan lisensi MIT.
+
+**[Muse Hub](https://github.com/ReyhanClazee/Muse-Hub)** — aplikasi Android berbahasa Indonesia buat mengelola beberapa akun Muse dalam satu tempat, dibangun dengan Tauri, TypeScript, dan Rust.
+
+**[Portofolio](https://portofolio-reyhan.vercel.app)** — portofolio coding gue dengan studi kasus proyek, tech stack, dan sertifikat.
+[Repo](https://github.com/ReyhanClazee/portofolio-reyhan)
 
 ## Tech Stack
 
-JavaScript · HTML · CSS · Python · PHP · Tailwind CSS · Next.js
+**Bahasa:** JavaScript · TypeScript · Python · HTML · CSS · Rust
+
+**Web & Aplikasi:** Next.js · React · Node.js · Tailwind CSS · Vite · Tauri · Android
+
+**Tools & Deployment:** Git · GitHub · Vercel · FFmpeg · Remotion
 
 ## GitHub Stats
 
