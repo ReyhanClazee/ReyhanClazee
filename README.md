@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/reyhan-profile-banner.svg" alt="Reyhan — Web Developer | AI Workflow Builder" width="100%" />
+  <img src="reyhan-profile-banner.svg" alt="Reyhan — Web Developer | AI Workflow Builder" width="100%" />
 </p><p align="center">
   <a href="https://portofolio-reyhan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0E7490?style=flat&labelColor=0B1220" alt="Portfolio" /></a>
   <a href="https://instagram.com/clazepl"><img src="https://img.shields.io/badge/Instagram-Connect-0E7490?style=flat&labelColor=0B1220" alt="Instagram" /></a>
